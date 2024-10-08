@@ -33,4 +33,12 @@ PINKY: [joint_1, joint_2, joint_3],
 ```
 
 ### Matrix
+```
 positions = [
+thumb_joint_1, thumb_joint_2, thumb_joint_3,
+index_joint_1, index_joint_2, index_joint_3,
+middle_joint_1, middle_joint_2, middle_joint_3,
+ring_joint_1, ring_joint_2, ring_joint_3,
+pinky_joint_1, pinky_joint_2, pinky_joint_3
+]
+```
