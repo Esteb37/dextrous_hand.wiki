@@ -68,5 +68,10 @@ Interface for controlling all Fingers and the Abduction and Wrist joints
 
 ## Singleton Instances
 
-All Subsystem classes should only be instantiated ONCE. This is to ensure there is only one source of communication between the software and the motor controller. 
-
+All Subsystem classes should only be instantiated ONCE. This is to ensure there is only one source of communication between the software and the motor controller. Therefore:
+```
+from dextrous_hand.Finger import Finger, THUMB
+new_thumb = Finger(IDS.THUMB)
+print(THUMB == new_thumb)
+'True'
+```
