@@ -16,7 +16,8 @@ Pinky = 4
 ## Sending positions to fingers
 ### Dictionary
 
-```positions = {
+```
+positions = {
 
 THUMB: [joint_1, joint_2, joint_3],
 
@@ -28,7 +29,8 @@ RING: [joint_1, joint_2, joint_3],
 
 PINKY: [joint_1, joint_2, joint_3],
 
-}```
+}
+```
 
 ### Matrix
 positions = [
