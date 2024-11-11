@@ -55,7 +55,7 @@ HAND.write_target(config) # Does nothing physically
 self.motor_bridge.write_targets() # Actually sends the command
 ```
 
-## Arm
+### Arm
 The arm is controlled through ROS2 topics
 ```python
 self.arm_subscription = self.create_subscription(PoseStamped,'/franka/end_effector_pose',self.arm_config_callback,10)
