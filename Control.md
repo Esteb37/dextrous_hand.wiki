@@ -2,7 +2,7 @@
 
 The `hand_node.py` already has everything you need. Just running it and publishing a /hand_config topic from somewhere else should work.
 
-## If you need to create another topic to control the hand, keep these things in mind
+## If you need to create another topic to control the hand
 
 This is the object that interfaces with our fingers, wrist and arm.
 ```python
