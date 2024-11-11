@@ -52,9 +52,18 @@ def hand_config_callback(self, msg):
 As easy as
 
 ```python
+"""Publishing node"""
 self.publisher = self.create_publisher(Float32MultiArray, 'hand_config', 10)
 ...
 self.publisher.publish(config.as_msg())
+```
+```python
+"""Receiving node"""
+self.subscriber = self.create_subscription(Float32MultiArray, 'hand_config', self.hand_config_callback, 10)
+...
+
+def hand_config_callback(self, msg):
+    self.config = HandConfig.from_msg(msg)
 ```
 
 # Reading a HandConfig
@@ -76,6 +85,11 @@ To read a specific joint
 ```python
 pinky_abd = config[ids.JOINTS.PINKY_ABD]
 pinky_abd = config[ids.SUBSYSTEMS.PINKY][0] # Following the structure architecture.py
+```
+
+To print the info
+```python
+print(config)
 ```
 
 # Modifying a HandConfig
@@ -101,5 +115,5 @@ config.PINKY[0] = pinky_abd
 If you do, you will manually have to run afterwards
 
 ```python
-config.reastrict()
+config.restrict()
 ```
