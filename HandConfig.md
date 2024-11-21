@@ -22,7 +22,7 @@ config = HandConfig(PINKY = [0.0, 0.0, 0.0],
                     RING=[0.0, 0.0, 0.0],
                     MIDDLE=[0.0, 0.0, 0.0],
                     INDEX=[0.0, 0.0, 0.0],
-                    THUMB=[0.0, 0.0, 0.0],
+                    THUMB=[0.0, 0.0, 0.0, 0.0],
                     WRIST=[0.0],
                     POSITION=[0.0, 0.0, 0.0],
                     ORIENTATION=[0.0, 0.0, 0.0])
